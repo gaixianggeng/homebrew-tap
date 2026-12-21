@@ -5,12 +5,12 @@
 class MimiRemote < Formula
   desc "iPad companion agent for user-owned Mac developer environments"
   homepage "https://github.com/gaixianggeng/mimi-remote"
-  version "1.1.22"
+  version "1.1.23"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gaixianggeng/mimi-remote/releases/download/v1.1.22/mimi-remote_1.1.22_darwin_amd64.tar.gz"
-      sha256 "c6dab7aadd71938a0c4c28b6c0ce870a7082d39a5d35ef99d8d7fbb1d036d44a"
+      url "https://github.com/gaixianggeng/mimi-remote/releases/download/v1.1.23/mimi-remote_1.1.23_darwin_amd64.tar.gz"
+      sha256 "8d368052b6bf6c15e9a4f5b5c9366d723f79fd12d051bf86a733450d3c2eed0b"
 
       define_method(:install) do
         bin.install "agentd"
@@ -18,8 +18,8 @@ class MimiRemote < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gaixianggeng/mimi-remote/releases/download/v1.1.22/mimi-remote_1.1.22_darwin_arm64.tar.gz"
-      sha256 "66433ba3225325dece7c5158a5673d37ef105f76fe142e4d08d815af9a2272b3"
+      url "https://github.com/gaixianggeng/mimi-remote/releases/download/v1.1.23/mimi-remote_1.1.23_darwin_arm64.tar.gz"
+      sha256 "7709fec904399079db72c2ea7fc8a94df8fe1db621c201c4848f6f5802c641e3"
 
       define_method(:install) do
         bin.install "agentd"
@@ -30,16 +30,16 @@ class MimiRemote < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gaixianggeng/mimi-remote/releases/download/v1.1.22/mimi-remote_1.1.22_linux_amd64.tar.gz"
-      sha256 "c3b7f74b15ea953d47bbc399a48bbea0e35b98491aa150f9b5493c7c25cceb04"
+      url "https://github.com/gaixianggeng/mimi-remote/releases/download/v1.1.23/mimi-remote_1.1.23_linux_amd64.tar.gz"
+      sha256 "72a8c1301be01e3b6162ffa3238811db0437a5bc91bbeb46a86e150e28b2cd88"
       define_method(:install) do
         bin.install "agentd"
         bin.install "mimi-tailcat-experiment" if OS.linux?
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gaixianggeng/mimi-remote/releases/download/v1.1.22/mimi-remote_1.1.22_linux_arm64.tar.gz"
-      sha256 "7e49419150d2a583112b4d154c64bfeb645fabcd4b2070ec9c512ca94e0ce80f"
+      url "https://github.com/gaixianggeng/mimi-remote/releases/download/v1.1.23/mimi-remote_1.1.23_linux_arm64.tar.gz"
+      sha256 "761378b97fcc955f9edbcd74c2cf6908a1e49383c2ed983ed6637163201e2d1a"
       define_method(:install) do
         bin.install "agentd"
         bin.install "mimi-tailcat-experiment" if OS.linux?
